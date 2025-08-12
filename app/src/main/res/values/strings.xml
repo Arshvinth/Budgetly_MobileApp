@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">Budgetly</string>
+    <string name="LaunchQuote">\"Small steps. Smart choices. Stronger finances.\"</string>
+    <string name="LaunchHeading">Budgetly\nYour Monthly Finance Tracker</string>
+    <string name="Login">LOGIN</string>
+    <string name="Username">Username</string>
+    <string name="pwd">Password</string>
+    <string name="SignUp">SignUp</string>
+    <string name="signUPCaps">SIGN UP</string>
+    <string name="ForgotPwd">Forgot Password</string>
+    <string name="RememberMe">Remember Me</string>
+    <string name="LoiginQuote">\"Good money habits start with monthly check-ins.\"</string>
+    <string name="GreetingL">Great To See\nYou Back!</string>
+    <string name="welcome">Welcome!</string>
+    <string name="Email">Email</string>
+    <string name="RePwd">Re-enter Password</string>
+    <string name="Hello">Hello</string>
+    <string name="TestUn">Test UserName</string>
+    <string name="Excelamation">!</string>
+    <string name="QuoteH">\"Plan. Save. Succeed.\"</string>
+    <string name="TotIncme">Total Income</string>
+    <string name="Rs">Rs.</string>
+    <string name="Zero">00.00</string>
+    <string name="AddIncome">Add Income</string>
+    <string name="View">View</string>
+    <string name="TotalExp">Total Expenses</string>
+    <string name="AddExp">Add Expense</string>
+    <string name="Budget">Your Budget</string>
+    <string name="Home">Home</string>
+    <string name="Budget1">Budget</string>
+    <string name="Savings">Savings</string>
+    <string name="QuoteAI">\"Money in, goals begin.\"</string>
+    <string name="Title">Title</string>
+    <string name="AmountRs">Amount in Rs.</string>
+    <string name="Amount">Amount</string>
+    <string name="Category">Category</string>
+    <string name="Date">Date</string>
+    <string name="QuoteAE">\"Track it before you lack it.\"</string>
+    <string name="ViewIncome"><![CDATA[View & edit\nIncome]]></string>
+    <string name="EdtExpense"><![CDATA[View & Edit\nExpense]]></string>
+    <string name="QuoteVI">\"Income in sight, goals in mind.\"</string>
+    <string name="QuoteVE">\"Control your spending, own your future.\"</string>
+    <string name="BudgetTop">Budget</string>
+    <string name="YourSavings">Your Savings</string>
+    <string name="QuoteS">\"Future you says thanks.\"</string>
+    <string name="QuoteB">\"Budget today. Breathe easy tomorrow.\"</string>
+    <string name="Food">Food</string>
+    <string name="SampDate">02/xx/20xx</string>
+    <string name="SampTitle">Hamburger</string>
+    <string name="SampAmount">000.00</string>
+    <string name="SelCategory">Select Category</string>
+    <string name="update">Update</string>
+    <string name="UpdateExpense">Update \nExpense</string>
+    <string name="Action">Action</string>
+    <string name="SampleTitleIncome">Salary</string>
+    <string name="UpdateIncome">Update\nIncome</string>
+    <string name="ExpectedIncome">Expected Income</string>
+    <string name="Salary">Salary</string>
+    <string name="Business">Business</string>
+    <string name="Other">Other</string>
+    <string name="ExpectedExp">Expected Expense</string>
+    <string name="Transport">Transport</string>
+    <string name="Bills">Bills</string>
+    <string name="Entertainment">Entertainment</string>
+    <string name="Edit">Edit Budget</string>
+    <string name="Month">This month</string>
+    <string name="TotalSavings">Total Savings</string>
+    <string name="YouSaved">This month you saved</string>
+    <string name="Congratulate">Congratulations!\nYou saved</string>
+    <string name="YrSavings">Your Savings</string>
+    <string name="TransactionHistory">Transaction \nHistory</string>
+    <string name="Type">Type</string>
+    <string name="sampCategory">Transport</string>
+    <string name="SampType">Expense</string>
+    <string name="History">History</string>
+    <string name="Backup">Backup Expenses</string>
+    <string name="DateFormat">DD/MM/YYYY</string>
+    <string name="Search">Search</string>
+    <string name="ViewbackUp">View BackUp</string>
+    <string-array name="category_array">
+        <item>Salary</item>
+        <item>Business</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="category_Expenses">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Entertainment</item>
+        <item>Bills</item>
+        <item>Other</item>
+    </string-array>
+</resources>
